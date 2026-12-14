@@ -71,7 +71,7 @@
       "description": "One of the most popular Nostr clients for iOS",
       "repo": "https://github.com/damus-io/damus",
       "repo_stars": 2150,
-      "repo_forks": 298,
+      "repo_forks": 297,
       "uri": "https://damus.io"
     },
     {
@@ -121,14 +121,14 @@
       "description": "Also available for Android with full Nostr protocol support",
       "repo": "https://github.com/damus-io/damus",
       "repo_stars": 2150,
-      "repo_forks": 298,
+      "repo_forks": 297,
       "uri": "https://damus.io"
     },
     {
       "name": "Nostros",
       "description": "Nostr client for Android with built-in lightning support",
       "repo": "https://github.com/KoalaSat/nostros",
-      "repo_stars": 411,
+      "repo_stars": 410,
       "repo_forks": 27,
       "uri": "https://play.google.com/store/apps/details?id=koalasat.nostros"
     },
